@@ -42,10 +42,25 @@
 
 由于我没办法知道你的产品会用到什么功能，我只能假设某个功能会被某个同学在某个地方用到，所以这些功能我只能保留在 Phaser 中。更何况我花了很多时间为这个功能写代码、写示例和文档。我更没有理由把这个功能删掉，它肯定对某些同学有用，对吧？
 
-最终的结果就是，所有的软件都变得越来越大、越来越复杂。
+最终的结果就是，所有的软件都变得越来越大、越来越复杂。而那些经典的功能反而被淹没了。然而， Phaser 不能像普通软件一样通过 UI 隐藏其复杂性。随着游戏的开发，你代码的业务逻辑难度和复杂度会指数型增长。现代编译工具提供一些缩减代码量的方法，例如 tree-shaking ，但在实际项目中很少起到真正的作用。
 
+随着 API 数量的增长，开发人员需要学习的内容也不断增加。最直接的结果就是导致学习曲线变得陡峭，尤其是当同一个问题有很多种解决方案时，“你可以这样做，或者这样，也许那样也可以……”。随着新特性不断被加入，雪球也被越滚越大，解决方案越来越复杂。
 
+简而言之， API 越复杂，解决问题所花费的时间就越长。正因如此，你需要很多学习资源才能入门，比如官方教程。一些有经验的开发者会直接浏览 Phaser 的源代码来了解其工作原理，因此我也尽可能的保证代码的可读性。但这也改变不了你要阅读源代码的事实。这件事让我知道，我在其他方面做得不够。也许文档可以写得更好，或者我更应该对整体代码结构的做一些改进。
 
+### 暗夜时代
+
+在我计划 Phaser 4 的时候，我就开始结合我写 Phaser 的经历和我工作的经历思考上面的问题。2001年的时候，我加入了一个叫做 [The Game Creators](http://www.thegamecreators.com/) 的公司。当时公司刚刚发布了一个 PC 端项目 [DarkBASIC](https://en.wikipedia.org/wiki/The_Game_Creators#DarkBASIC) ，我很喜欢它。
+
+![darkbasic-box](https://raw.githubusercontent.com/phasercn/phaser4-doc/master/src/assets/blog/%E3%80%90%E5%AE%98%E6%96%B9%E3%80%91%20Phaser%204%20%E5%BC%80%E5%8F%91%E8%BF%9B%E5%B1%95/darkbasic-box.png)
+
+DarkBASIC 实质上就是将 DirectX 包装成一个简单易用的 BASIC 语言子集。它最初是为制作游戏而设计的，并具有许多专门用于游戏开发的功能。下面是一小段 DarkBASIC 代码：
+
+![darkbasic-editor](https://raw.githubusercontent.com/phasercn/phaser4-doc/master/src/assets/blog/%E3%80%90%E5%AE%98%E6%96%B9%E3%80%91%20Phaser%204%20%E5%BC%80%E5%8F%91%E8%BF%9B%E5%B1%95/darkbasic-editor.png)
+
+我相信就算你没用过 DarkBASIC ，也能看得出这段代码实现了什么功能。这个界面就是你开发时需要使用的 IDE 界面， 640 × 480 分辨率。
+
+DarkBASIC 的创作者们有很好的背景，他们曾经工作过的团队是 Amiga 系统（译注：上古时期一个专门用来玩游戏的操作系统）上 [AMOS](http://www.powerprograms.nl/amiga/amiga-all-about-amos.html) （译注：一个 16 位的 BASIC 语言翻译器）的开发团队。他们看到了一块市场上的空白，并迅速填补了空白。了解一下当时技术的大环境对我们来说很必要。在当时，我们现在所说的 GPU 刚刚开始发展起来。 NVIDIA 并不像现在这么牛X，它也只是众多 GPU 生产厂商之中的一家，当时刚刚发布了初代的 [GeForce 256](https://en.wikipedia.org/wiki/GeForce#GeForce_256) 显卡。这是一款很棒的 GPU ，我还记得当时安装并运行[早期 NVIDIA 技术演示](https://www.youtube.com/watch?v=G_xwneiOBuQ)时的激动心情。
 
 
 
