@@ -62,9 +62,33 @@ DarkBASIC 实质上就是将 DirectX 包装成一个简单易用的 BASIC 语言
 
 DarkBASIC 的创作者们有很好的背景，他们曾经工作过的团队是 Amiga 系统（译注：上古时期一个专门用来玩游戏的操作系统）上 [AMOS](http://www.powerprograms.nl/amiga/amiga-all-about-amos.html) （译注：一个 16 位的 BASIC 语言翻译器）的开发团队。他们看到了一块市场上的空白，并迅速填补了空白。了解一下当时技术的大环境对我们来说很必要。在当时，我们现在所说的 GPU 刚刚开始发展起来。 NVIDIA 并不像现在这么牛X，它也只是众多 GPU 生产厂商之中的一家，当时刚刚发布了初代的 [GeForce 256](https://en.wikipedia.org/wiki/GeForce#GeForce_256) 显卡。这是一款很棒的 GPU ，我还记得当时安装并运行[早期 NVIDIA 技术演示](https://www.youtube.com/watch?v=G_xwneiOBuQ)时的激动心情。
 
+那时候大部分电脑都没有独立的 GPU ，所以能提供最新特性，像是硬件层面支持的发光或阴影效果，是很具有突破性的。自从 Windows 95 发布以来，微软的 DirectX 的功能就不断增加，以适应 GPU 支持的新特性，同时发布了 DirectX 7 。 DarkBASIC 就是为了能够在不使用 C++ 的情况下，方便实用 DirectX 而出现的，而且在这方面做得很好。
 
+在 Web 游戏方面，也有着相似的发展过程。当 HTML5 刚出现的时候，我们可以使用的只有 `<canvas>` 标签。浏览器的 GPU 加速功能只支持少量的 CSS 变形，而 WebGL 也需要特殊配置才能获得支持。在当时的技术背景下，你能使用的功能非常有限，这和早期的 DirectX 非常相似。
 
+早期的 HTML5 也有一些和 DarkBASIC 类似的游戏框架，比如 [Impact.js](https://impactjs.com/) ，技术原因这些框架也天生收到限制。它们可以实现的功能非常有限，因此它们提供的方法也大大少于现在的游戏框架。但从另一个角度来说，它们也非常容易学习。
 
+DarkBASIC 的竞争者相继出现，最大的竞争者就是 [Blitz Basic](https://en.wikipedia.org/wiki/Blitz_BASIC) 。它同样受到 Amiga 的原生支持，同样包装了 DirectX ，也同样提供一系列功能强大、简单易用的 BASIC 游戏开发方法。并有大批忠实的追随者。我和其他的开发者一样，会尽最大努力推动开发语言的发展，来创造炫彩斑斓的效果和游戏。整个的技术环境变化得非常快。 GPU 变得越来越普遍且强大。 DirectX 也跟着一起进化，不断增加许多新功能。
+
+作为商业软件， DarkBASIC 和 Blitz Basic 的新版本备受期待。当然它们各自所属的公司也收入颇丰，更重要的是，这是一次随着 DirectX 的发展添加更多更酷的新功能的机会，开发者们也一起学到了很多小技巧。随后，两家公司分别发布了新版本， DarkBASIC 变成了 DarkBASIC 专业版， Blitz 变成了 Blitz 3D 。几年之后， Blitz 重构变成了 Blitz Max 。
+
+![darkbasic-pro](https://raw.githubusercontent.com/phasercn/phaser4-doc/master/src/assets/blog/%E3%80%90%E5%AE%98%E6%96%B9%E3%80%91%20Phaser%204%20%E5%BC%80%E5%8F%91%E8%BF%9B%E5%B1%95/darkbasic-pro.png)
+
+我和 DarkBASIC 的开发者 Lee Bamber 聊了一些关于产品生命周期的话题，他说到：
+
+> 最初这个项目只是我根据爱好做的一个业余项目，这是我第一次尝试将脚本代码转化为字节码，并直接运行在翻译器上，我从中学到了很多很多。我当时是个新手，独立进行开发，但是我很享受整个过程，几乎完成了整个项目。当然这也意味着这个项目没有经过行业的检验，开发效率也非常低。
+
+> DarkBASIC 专业版的开发尝试着做得更好，在早期发布过几个版本。我记得有一次我邀请我的叔叔来帮忙开发编译器，这个编译器是我第一次尝试编写一个能够直接在编译过程生成机器码的编译器。我和我的叔叔 Malc 随着这一过程成长了很多，所以我们也了解到经历这一过程是非常正确的选择。
+
+> 那是很久以前的事了，但是记得当我完成了 DarkBASIC 经典版本后，用户都期待 DarkBASIC 专业版能做的更好。那时应该就是这个项目的萌芽期和成熟期的分界点。在这之前，我写的所有代码都是因为我个人的喜好，也包括一点点因此创业而得的收入。从 DarkBASIC 专业版开始，它变成了一个庞大的项目，并且需要听取很多人的意见。我从来没觉得开发代码及商业化售卖软件的过程是煎熬的，这其中有苦有甜。
+
+Lee 说的这些感受我 100% 认同。 Phaser v1 刚刚发布的时候，我只是作为一个爱好进行开发，但不久就超出我的预料，每发布一个版本都承载着大家很高的期望。
+
+我记得 Phaser 发布的时候，我一直在为 DarkBASIC 专业版的开发和发布工作，并且负责管理 DarkBASIC 专业版的社区论坛及用户支持。我接触过很多对于 DarkBASIC 专业版的抱怨和提问。实话说，真的有 [非](https://forum.thegamecreators.com/thread/424) [常](https://forum.thegamecreators.com/thread/318) [多](https://forum.thegamecreators.com/thread/273) 。
+
+![dbpro-complaint](https://raw.githubusercontent.com/phasercn/phaser4-doc/master/src/assets/blog/%E3%80%90%E5%AE%98%E6%96%B9%E3%80%91%20Phaser%204%20%E5%BC%80%E5%8F%91%E8%BF%9B%E5%B1%95/dbpro-complaint.png)
+
+和 Phaser 3 一样， DarkBASIC 专业版也经历了难产期。期初是几个开发人员的愿景，他们自己试图掌握最新版本的 DirectX 和 GPU 的新功能，同时仍试图新项目尽可能与以前的版本紧密联系。
 
 
 
